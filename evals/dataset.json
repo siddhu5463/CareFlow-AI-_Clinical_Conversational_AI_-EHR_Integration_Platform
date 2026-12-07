@@ -1,0 +1,7 @@
+[
+  {"message": "Where is my order 1234?", "intent": "order_tracking", "tools": ["get_order"]},
+  {"message": "I want a refund for order 55", "intent": "refund", "tools": ["get_order", "create_refund"]},
+  {"message": "Book an appointment please", "intent": "scheduling", "tools": ["available_slots", "book_slot"]},
+  {"message": "How long do refunds take to process?", "intent": "refund", "tools": []},
+  {"message": "Let me talk to a human", "intent": "escalation", "tools": []}
+]
